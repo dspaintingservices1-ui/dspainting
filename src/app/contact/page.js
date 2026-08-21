@@ -90,11 +90,11 @@ export default function Contactpage() {
           <span className="flex items-center gap-4 ">
             <AiOutlinePhone className="text-lg" />
             <Link href="" className="hover:text-primary font-bold !text-sm  md:!text-base">
-            +1 (647) 571-9868
+            +1 (416) 576-8101
             </Link>
           
             {/* <Link href="" className="hover:text-primary font-bold text-sm md:!text-base">
-            +1 (647) 571-9868
+            +1 (416) 576-8101
             </Link> */}
           </span>
         </div>

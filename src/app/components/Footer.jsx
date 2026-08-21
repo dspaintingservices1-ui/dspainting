@@ -43,10 +43,10 @@ const Footer = () => {
             <span className="flex items-center text-sm md:text-base gap-4">
               <AiOutlinePhone />
               <Link
-                href="tel:+1 (647) 571-9868
+                href="tel:+1 (416) 576-8101
 "
               >
-                +1 (647) 571-9868
+                +1 (416) 576-8101
               </Link>
             </span>
           </div>

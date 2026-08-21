@@ -114,7 +114,7 @@ export default function PrivacyPolicy() {
             <div className="space-y-3">
               <ContactRow icon="building" label="Company" value="Ds' Painting Services" />
               <ContactRow icon="mail" label="Email" value="dspaintingservices1@gmail.com" href="mailto:dspaintingservices1@gmail.com" />
-              <ContactRow icon="phone" label="Phone" value="+1-647-571-9868" href="tel:+16475719868" />
+              <ContactRow icon="phone" label="Phone" value="+1-647-571-" href="tel:+14165768101" />
             </div>
           </Section>
 
